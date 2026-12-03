@@ -189,8 +189,6 @@
 
     .chart-note {
       margin: 12px 0 0;
-      color: #999999;
-      font-size: 0.9em;
     }
 
     .summary-note {
@@ -279,7 +277,7 @@
   <link rel="stylesheet" href="assets/titles.css">
   <link rel="stylesheet" href="assets/performance.css">
   <script src="assets/chart-motion.js" defer></script>
-  <link rel="stylesheet" href="assets/notes.css">
+  <link rel="stylesheet" href="assets/notes.css?v=2">
 </head>
 
 <body>
@@ -317,7 +315,7 @@
   </p>
 
   <section aria-labelledby="performance-summary">
-    <h2 class="perf-title" id="performance-summary">FFI Performance vs. S&amp;P 500</h2>
+    <h2 class="perf-title" id="performance-summary">FFI vs. S&amp;P 500 performance</h2>
     <table class="perf-table performance-table">
         <colgroup><col><col><col></colgroup>
       <thead>
@@ -340,7 +338,7 @@
         </tr>
       </tbody>
     </table>
-    <p class="chart-note summary-note">Growth of $1 invested illustrates a hypothetical investment with no subsequent deposits or withdrawals in the time period. Annualised return expresses cumulative growth as a compound annual rate. Returns are in US dollars. S&amp;P 500 includes reinvested dividends, as tracked by the SPXTR. Inception: 5 October 2023.</p>
+    <p class="chart-note summary-note">Growth of $1 invested illustrates what a hypothetical investment of $1 at inception would be worth today. Annualised return expresses cumulative growth as a compound annual rate. Returns are in US dollars. S&amp;P 500 includes reinvested dividends, as tracked by the SPXTR.<br>Inception: 5 October 2023</p>
   </section>
 
   <!-- Charts -->
@@ -402,7 +400,7 @@
     <path stroke="#999999" stroke-width="2" d="M282 488 L302 488"/><text class="chart-legend" x="309" y="494">FFI CAR</text>
     <path stroke="#000000" stroke-dasharray="0.1 6" stroke-linecap="round" stroke-width="2" d="M434 488 L454 488"/><text class="chart-legend" x="461" y="494">S&amp;P 500 CAR</text>
     </svg>
-    <p class="chart-note">Compound annual return is the constant annual rate that would produce the cumulative return since inception when compounded over the same period. It is a geometric annualised return, rather than a simple average of yearly returns.</p>
+    <p class="chart-note">Compound annual return is the constant annual rate that produces the cumulative return since inception. It is a geometric annualised return, rather than a simple average of yearly returns.</p>
   </div>
 
   <div class="chart">
@@ -435,7 +433,7 @@
     <path stroke="#999999" stroke-width="2" d="M282 488 L302 488"/><text class="chart-legend" x="309" y="494">FFI CR</text>
     <path stroke="#000000" stroke-dasharray="0.1 6" stroke-linecap="round" stroke-width="2" d="M434 488 L454 488"/><text class="chart-legend" x="461" y="494">S&amp;P 500 CR</text>
     </svg>
-    <p class="chart-note">Cumulative return is the total compounded return since inception. Each point shows the total gain or loss from inception to the stated year-end, rather than the return for that period alone.</p>
+    <p class="chart-note">Cumulative return is the total compounded return since inception. Each point shows the total gain or loss from inception to the stated year-end, rather than the return for that year alone.</p>
   </div>
 
   <footer class="disclaimer">

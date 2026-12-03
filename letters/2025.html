@@ -382,19 +382,29 @@
     <h2 class="perf-title" id="investment-ledger">Investment ledger</h2>
     <div class="ledger-scroll" role="region" aria-label="2025 investment ledger" tabindex="0">
       <table class="perf-table ledger-table" aria-describedby="ledger-note" aria-labelledby="investment-ledger">
-        <colgroup><col><col><col><col><col></colgroup>
+        <colgroup><col><col><col><col><col><col></colgroup>
         <thead>
           <tr>
             <th scope="col">Holding</th>
-            <th scope="col" class="numeric">Purchase Price</th>
-            <th scope="col" class="numeric">Exit Price</th>
-            <th scope="col" class="numeric">Price Change</th>
+            <th scope="col">Initiated</th>
+            <th scope="col" class="numeric">Purchase price</th>
+            <th scope="col" class="numeric">End price</th>
+            <th scope="col" class="numeric">Price change</th>
             <th scope="col">Status</th>
           </tr>
         </thead>
         <tbody>
           <tr>
+            <td>INTC</td>
+            <td>2024</td>
+            <td class="numeric">$22.40</td>
+            <td class="numeric">$36.90</td>
+            <td class="numeric">+64.77%</td>
+            <td>Held</td>
+          </tr>
+          <tr>
             <td>RDDT</td>
+            <td>2025</td>
             <td class="numeric">$107.62</td>
             <td class="numeric">$95.64</td>
             <td class="numeric">−11.13%</td>
@@ -402,6 +412,7 @@
           </tr>
           <tr>
             <td>TSM</td>
+            <td>2025</td>
             <td class="numeric">$244.89</td>
             <td class="numeric">$287.58</td>
             <td class="numeric">+17.43%</td>
@@ -409,38 +420,34 @@
           </tr>
           <tr>
             <td>GOOG</td>
+            <td>2025</td>
             <td class="numeric">$203.68</td>
             <td class="numeric">$302.21</td>
             <td class="numeric">+48.38%</td>
             <td>Exited</td>
           </tr>
           <tr>
-            <td>INTC</td>
-            <td class="numeric">$22.40</td>
-            <td class="numeric">$36.90</td>
-            <td class="numeric">+64.77%</td>
+            <td>META</td>
+            <td>2025</td>
+            <td class="numeric">$636.10</td>
+            <td class="numeric">$660.09</td>
+            <td class="numeric">+3.77%</td>
             <td>Held</td>
           </tr>
           <tr>
             <td>AMZN</td>
+            <td>2025</td>
             <td class="numeric">$248.26</td>
             <td class="numeric">$230.82</td>
             <td class="numeric">−7.02%</td>
-            <td>Held</td>
-          </tr>
-          <tr>
-            <td>META</td>
-            <td class="numeric">$636.10</td>
-            <td class="numeric">$660.09</td>
-            <td class="numeric">+3.77%</td>
             <td>Held</td>
           </tr>
         </tbody>
       </table>
     </div>
     <div class="ledger-note" id="ledger-note">
-      <p>Purchase price reflects the initial acquisition cost of each position before fees, with multiple fills quantity-weighted. Sales and repurchases within the same calendar year are treated as one position. Positions held at year-end retain their original purchase price in subsequent years. Following a fully exited year-end position, the next purchase establishes a new entry price.</p>
-      <p>Exit price reflects the last sale or, for positions still held, the year-end quote. Status is as at year-end. Price changes illustrate the holding's journey and may span multiple years. They do not account for intervening trades, leverage, position sizes, dividends, fees or currency effects, and do not alone show investment or portfolio returns. Prices are in US dollars unless marked otherwise.</p>
+      <p>Initiated shows the year the position was opened. Purchase price reflects the initial acquisition cost of each position before fees, with multiple fills quantity-weighted. Sales and repurchases within the same calendar year are treated as one position. Positions held at year-end retain their original purchase price in the subsequent year. Following a fully exited year-end position, a new purchase establishes a new entry price.</p>
+      <p>End price reflects the last sale or, for positions still held, the year-end quote. Price changes illustrate the holding's journey and may span multiple years. They do not account for intervening trades, leverage, position sizes, dividends, fees or currency effects, and do not alone show investment or portfolio returns. Status is as at year-end. Prices are in US dollars unless marked otherwise.</p>
     </div>
   </section>
 

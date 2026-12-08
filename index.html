@@ -276,7 +276,7 @@
   <link rel="stylesheet" href="assets/tables.css">
   <link rel="stylesheet" href="assets/titles.css">
   <link rel="stylesheet" href="assets/performance.css">
-  <script src="assets/chart-motion.js" defer></script>
+  <script src="assets/chart-motion.js?v=2" defer></script>
   <link rel="stylesheet" href="assets/notes.css?v=2">
 </head>
 
@@ -343,8 +343,7 @@
   <!-- Charts -->
   <div class="chart">
     <h2 class="chart-title">Time-weighted return</h2>
-    <svg class="performance-chart" data-metric="twr" role="img" aria-labelledby="performance-twr-title performance-twr-desc" viewBox="0 0 817 506" width="817" height="506" xmlns="http://www.w3.org/2000/svg">
-    <title id="performance-twr-title">Time-weighted return: FFI and S&amp;P 500 total return, USD</title>
+    <svg class="performance-chart" data-metric="twr" role="img" aria-label="Time-weighted return: FFI and S&amp;P 500 total return, USD" aria-describedby="performance-twr-desc" viewBox="0 0 817 506" width="817" height="506" xmlns="http://www.w3.org/2000/svg">
     <desc id="performance-twr-desc">2023: FFI -18.10%, S&amp;P 500 12.32%; 2024: FFI 58.45%, S&amp;P 500 25.02%; 2025: FFI 52.21%, S&amp;P 500 17.88%. Year-end observations. Lines connect reported observations and do not show daily performance.</desc>
     <defs><clipPath id="performance-twr-plot"><rect x="104" y="30" width="688" height="385"/></clipPath></defs>
     <text class="chart-axis" x="104" y="411.000" text-anchor="end">-25%</text>
@@ -357,12 +356,12 @@
     <circle class="chart-point" data-series="ffi" data-x="190" data-year="2023" cx="190" cy="379.820828" r="4" fill="#fff" stroke="#999999" stroke-width="2"/>
     <circle class="chart-point" data-series="ffi" data-x="437.5" data-year="2024" cx="437.5" cy="100.394487" r="4" fill="#fff" stroke="#999999" stroke-width="2"/>
     <circle class="chart-point" data-series="ffi" data-x="685" data-year="2025" cx="685" cy="123.189315" r="4" fill="#fff" stroke="#999999" stroke-width="2"/>
-    <text class="chart-value" data-x="190" data-year="2023" data-value="-0.181015966139241" x="190" y="363.821" fill="#999999" text-anchor="middle">-18.10%</text>
-    <text class="chart-value" data-x="437.5" data-year="2024" data-value="0.584535651119175" x="437.5" y="84.394" fill="#999999" text-anchor="middle">58.45%</text>
-    <text class="chart-value" data-x="685" data-year="2025" data-value="0.522084067438409" x="685" y="107.189" fill="#999999" text-anchor="middle">52.21%</text>
-    <text class="chart-value" data-x="190" data-year="2023" data-value="0.123183551319059" x="190" y="252.788" fill="#000000" text-anchor="middle">12.32%</text>
-    <text class="chart-value" data-x="437.5" data-year="2024" data-value="0.250196798358039" x="437.5" y="206.428" fill="#000000" text-anchor="middle">25.02%</text>
-    <text class="chart-value" data-x="685" data-year="2025" data-value="0.178799735456573" x="685" y="232.488" fill="#000000" text-anchor="middle">17.88%</text>
+    <text class="chart-value" data-x="190" data-year="2023" data-value="-0.181015966139241" x="190" y="403.821" fill="#999999" text-anchor="middle">-18.10%</text>
+    <text class="chart-value" data-x="437.5" data-year="2024" data-value="0.584535651119175" x="437.5" y="88.394" fill="#999999" text-anchor="middle">58.45%</text>
+    <text class="chart-value" data-x="685" data-year="2025" data-value="0.522084067438409" x="685" y="107.597" fill="#999999" text-anchor="middle">52.21%</text>
+    <text class="chart-value" data-x="190" data-year="2023" data-value="0.123183551319059" x="190" y="249.483" fill="#000000" text-anchor="middle">12.32%</text>
+    <text class="chart-value" data-x="437.5" data-year="2024" data-value="0.250196798358039" x="437.5" y="253.733" fill="#000000" text-anchor="middle">25.02%</text>
+    <text class="chart-value" data-x="685" data-year="2025" data-value="0.178799735456573" x="685" y="272.488" fill="#000000" text-anchor="middle">17.88%</text>
     <text class="chart-axis chart-year" x="190" y="443" text-anchor="middle">2023</text>
     <text class="chart-axis chart-year" x="437.5" y="443" text-anchor="middle">2024</text>
     <text class="chart-axis chart-year" x="685" y="443" text-anchor="middle">2025</text>
@@ -374,8 +373,7 @@
 
   <div class="chart">
     <h2 class="chart-title">Compound annual return</h2>
-    <svg class="performance-chart" data-metric="car" role="img" aria-labelledby="performance-car-title performance-car-desc" viewBox="0 0 817 506" width="817" height="506" xmlns="http://www.w3.org/2000/svg">
-    <title id="performance-car-title">Compound annual return: FFI and S&amp;P 500 total return, USD</title>
+    <svg class="performance-chart" data-metric="car" role="img" aria-label="Compound annual return: FFI and S&amp;P 500 total return, USD" aria-describedby="performance-car-desc" viewBox="0 0 817 506" width="817" height="506" xmlns="http://www.w3.org/2000/svg">
     <desc id="performance-car-desc">2023: FFI -18.10%, S&amp;P 500 12.32% (non-annualised period TWR); 2024: FFI 23.36%, S&amp;P 500 31.46%; 2025: FFI 35.49%, S&amp;P 500 25.22%. Year-end observations. Lines connect reported observations and do not show daily performance.</desc>
     <defs><clipPath id="performance-car-plot"><rect x="104" y="30" width="688" height="385"/></clipPath></defs>
     <text class="chart-axis" x="104" y="386.667" text-anchor="end">-20%</text>
@@ -387,12 +385,12 @@
     <circle class="chart-point" data-series="ffi" data-x="190" data-year="2023" cx="190" cy="371.427770" r="4" fill="#fff" stroke="#999999" stroke-width="2"/>
     <circle class="chart-point" data-series="ffi" data-x="437.5" data-year="2024" cx="437.5" cy="169.624246" r="4" fill="#fff" stroke="#999999" stroke-width="2"/>
     <circle class="chart-point" data-series="ffi" data-x="685" data-year="2025" cx="685" cy="110.615800" r="4" fill="#fff" stroke="#999999" stroke-width="2"/>
-    <text class="chart-value" data-x="190" data-year="2023" data-value="-0.181015966139241" x="190" y="355.428" fill="#999999" text-anchor="middle">-18.10%</text>
-    <text class="chart-value" data-x="437.5" data-year="2024" data-value="0.233648809017224" x="437.5" y="223.624" fill="#999999" text-anchor="middle">23.36%</text>
-    <text class="chart-value" data-x="685" data-year="2025" data-value="0.354899040191198" x="685" y="94.616" fill="#999999" text-anchor="middle">35.49%</text>
-    <text class="chart-value" data-x="190" data-year="2023" data-value="0.123183551319059" x="190" y="207.384" fill="#000000" text-anchor="middle">12.32%</text>
-    <text class="chart-value" data-x="437.5" data-year="2024" data-value="0.314587399564877" x="437.5" y="114.234" fill="#000000" text-anchor="middle">31.46%</text>
-    <text class="chart-value" data-x="685" data-year="2025" data-value="0.252165289667265" x="685" y="186.613" fill="#000000" text-anchor="middle">25.22%</text>
+    <text class="chart-value" data-x="190" data-year="2023" data-value="-0.181015966139241" x="190" y="395.428" fill="#999999" text-anchor="middle">-18.10%</text>
+    <text class="chart-value" data-x="437.5" data-year="2024" data-value="0.233648809017224" x="437.5" y="225.424" fill="#999999" text-anchor="middle">23.36%</text>
+    <text class="chart-value" data-x="685" data-year="2025" data-value="0.354899040191198" x="685" y="98.616" fill="#999999" text-anchor="middle">35.49%</text>
+    <text class="chart-value" data-x="190" data-year="2023" data-value="0.123183551319059" x="190" y="196.706" fill="#000000" text-anchor="middle">12.32%</text>
+    <text class="chart-value" data-x="437.5" data-year="2024" data-value="0.314587399564877" x="437.5" y="118.234" fill="#000000" text-anchor="middle">31.46%</text>
+    <text class="chart-value" data-x="685" data-year="2025" data-value="0.252165289667265" x="685" y="184.613" fill="#000000" text-anchor="middle">25.22%</text>
     <text class="chart-axis chart-year" x="190" y="443" text-anchor="middle">2023</text>
     <text class="chart-axis chart-year" x="437.5" y="443" text-anchor="middle">2024</text>
     <text class="chart-axis chart-year" x="685" y="443" text-anchor="middle">2025</text>
@@ -404,8 +402,7 @@
 
   <div class="chart">
     <h2 class="chart-title">Cumulative return</h2>
-    <svg class="performance-chart" data-metric="cr" role="img" aria-labelledby="performance-cr-title performance-cr-desc" viewBox="0 0 817 506" width="817" height="506" xmlns="http://www.w3.org/2000/svg">
-    <title id="performance-cr-title">Cumulative return: FFI and S&amp;P 500 total return, USD</title>
+    <svg class="performance-chart" data-metric="cr" role="img" aria-label="Cumulative return: FFI and S&amp;P 500 total return, USD" aria-describedby="performance-cr-desc" viewBox="0 0 817 506" width="817" height="506" xmlns="http://www.w3.org/2000/svg">
     <desc id="performance-cr-desc">2023: FFI -18.10%, S&amp;P 500 12.32%; 2024: FFI 29.77%, S&amp;P 500 40.42%; 2025: FFI 97.52%, S&amp;P 500 65.53%. Year-end observations. Lines connect reported observations and do not show daily performance.</desc>
     <defs><clipPath id="performance-cr-plot"><rect x="104" y="30" width="688" height="385"/></clipPath></defs>
     <text class="chart-axis" x="104" y="411.000" text-anchor="end">-25%</text>
@@ -420,12 +417,12 @@
     <circle class="chart-point" data-series="ffi" data-x="190" data-year="2023" cx="190" cy="388.213885" r="4" fill="#fff" stroke="#999999" stroke-width="2"/>
     <circle class="chart-point" data-series="ffi" data-x="437.5" data-year="2024" cx="437.5" cy="271.724046" r="4" fill="#fff" stroke="#999999" stroke-width="2"/>
     <circle class="chart-point" data-series="ffi" data-x="685" data-year="2025" cx="685" cy="106.862452" r="4" fill="#fff" stroke="#999999" stroke-width="2"/>
-    <text class="chart-value" data-x="190" data-year="2023" data-value="-0.181015966139241" x="190" y="414.214" fill="#999999" text-anchor="middle">-18.10%</text>
-    <text class="chart-value" data-x="437.5" data-year="2024" data-value="0.297709399349766" x="437.5" y="297.724" fill="#999999" text-anchor="middle">29.77%</text>
-    <text class="chart-value" data-x="685" data-year="2025" data-value="0.975222800915347" x="685" y="90.862" fill="#999999" text-anchor="middle">97.52%</text>
-    <text class="chart-value" data-x="190" data-year="2023" data-value="0.123183551319059" x="190" y="298.192" fill="#000000" text-anchor="middle">12.32%</text>
-    <text class="chart-value" data-x="437.5" data-year="2024" data-value="0.404200479827500" x="437.5" y="229.811" fill="#000000" text-anchor="middle">40.42%</text>
-    <text class="chart-value" data-x="685" data-year="2025" data-value="0.655271154148650" x="685" y="210.717" fill="#000000" text-anchor="middle">65.53%</text>
+    <text class="chart-value" data-x="190" data-year="2023" data-value="-0.181015966139241" x="190" y="412.214" fill="#999999" text-anchor="middle">-18.10%</text>
+    <text class="chart-value" data-x="437.5" data-year="2024" data-value="0.297709399349766" x="437.5" y="314.080" fill="#999999" text-anchor="middle">29.77%</text>
+    <text class="chart-value" data-x="685" data-year="2025" data-value="0.975222800915347" x="685" y="94.862" fill="#999999" text-anchor="middle">97.52%</text>
+    <text class="chart-value" data-x="190" data-year="2023" data-value="0.123183551319059" x="190" y="291.417" fill="#000000" text-anchor="middle">12.32%</text>
+    <text class="chart-value" data-x="437.5" data-year="2024" data-value="0.404200479827500" x="437.5" y="224.184" fill="#000000" text-anchor="middle">40.42%</text>
+    <text class="chart-value" data-x="685" data-year="2025" data-value="0.655271154148650" x="685" y="218.344" fill="#000000" text-anchor="middle">65.53%</text>
     <text class="chart-axis chart-year" x="190" y="443" text-anchor="middle">2023</text>
     <text class="chart-axis chart-year" x="437.5" y="443" text-anchor="middle">2024</text>
     <text class="chart-axis chart-year" x="685" y="443" text-anchor="middle">2025</text>

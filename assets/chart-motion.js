@@ -1,4 +1,4 @@
-/* One quiet reveal on entry. The finished SVG remains the no-JS fallback. */
+/* Percentage label placement and a quiet reveal on entry. */
 (() => {
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const ns = 'http://www.w3.org/2000/svg';
@@ -64,9 +64,50 @@
     chart.frame = requestAnimationFrame(draw);
   }
 
+  function positionValueLabels(svg, paths) {
+    const curves = paths.map(path => Array.from(
+      path.getAttribute('d').matchAll(/[ML]\s*(-?[\d.]+)\s+(-?[\d.]+)/g),
+      ([, x, y]) => ({ x: Number(x), y: Number(y) })
+    ));
+    const labelsByYear = new Map();
+    svg.querySelectorAll('.chart-value[data-year]').forEach(label => {
+      const year = label.dataset.year;
+      if (!labelsByYear.has(year)) labelsByYear.set(year, []);
+      labelsByYear.get(year).push(label);
+    });
+
+    for (const pair of labelsByYear.values()) {
+      if (pair.length !== 2) continue;
+      pair.sort((a, b) => Number(b.dataset.value) - Number(a.dataset.value));
+      pair.forEach((label, index) => {
+        const box = label.getBBox();
+        const curveEdges = [];
+        // Use both lines across the text's width, including the adjacent slopes.
+        for (const curve of curves) {
+          for (let i = 1; i < curve.length; i += 1) {
+            const from = curve[i - 1];
+            const to = curve[i];
+            const left = Math.max(from.x, box.x - 2);
+            const right = Math.min(to.x, box.x + box.width + 2);
+            if (left > right || from.x === to.x) continue;
+            for (const x of [left, right]) {
+              curveEdges.push(from.y + (to.y - from.y) * (x - from.x) / (to.x - from.x));
+            }
+          }
+        }
+        if (!curveEdges.length) return;
+        const shift = index === 0
+          ? Math.min(...curveEdges) - 8 - (box.y + box.height)
+          : Math.max(...curveEdges) + 8 - box.y;
+        label.setAttribute('y', (Number(label.getAttribute('y')) + shift).toFixed(3));
+      });
+    }
+  }
+
   document.querySelectorAll('.chart svg').forEach((svg, index) => {
     const series = [...svg.querySelectorAll('.chart-series')];
     if (series.length !== 2) return;
+    positionValueLabels(svg, series);
     const bounds = series.map(path => path.getBBox());
     const startX = Math.min(...bounds.map(box => box.x)) - 1;
     const endX = Math.max(...bounds.map(box => box.x + box.width)) + 1;

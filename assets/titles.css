@@ -1,3 +1,11 @@
+/* Keep the header square fixed. Scaling the 50% PNG by 66/50 gives a 66% mark. */
+.logo-icon {
+  display: block;
+  width: 22px;
+  height: 22px;
+  background: url("field-smock-50-transparent.png") center / 132% no-repeat;
+}
+
 /* Shared page titles and opening-content spacing on every page. */
 .page {
   --page-title-gap: 18px;

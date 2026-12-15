@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-GE3S1QLJ5K"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-GE3S1QLJ5K');
+  </script>
+  <meta charset="UTF-8">
+  <title>fieldsmock</title>
+  <meta name="description" content="fieldsmock perpetual calendar">
+  <link rel="canonical" href="https://fieldsmock.com/curation">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="fieldsmock">
+  <meta property="og:title" content="fieldsmock">
+  <meta property="og:description" content="fieldsmock perpetual calendar">
+  <meta property="og:url" content="https://fieldsmock.com/curation">
+  <meta property="og:image" content="https://fieldsmock.com/assets/mud-1600.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="1200">
+  <meta property="og:image:alt" content="A horse and cart on a misty beach">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="fieldsmock">
+  <meta name="twitter:description" content="fieldsmock perpetual calendar">
+  <meta name="twitter:image" content="https://fieldsmock.com/assets/mud-1600.jpg">
+  <meta name="twitter:image:alt" content="A horse and cart on a misty beach">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-a5a5bc78-16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-a5a5bc78-32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-a5a5bc78-48.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="assets/content-protection.css?v=2">
+  <script src="assets/content-protection.js?v=2" defer></script>
+
+  <style>
+    body {
+      font-family: Baskerville, serif;
+      margin: 0;
+      color: #000;
+      background: #fff;
+    }
+
+    :root {
+      color-scheme: light;
+      background: #fff;
+      --content-font-size-desktop: 18px;
+      --content-font-size-mobile: 16px;
+    }
+
+    .site-header, .site-header *, .page, .page * {
+      font-family: Baskerville, serif;
+    }
+
+    /* === HEADER === */
+    .site-header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: #fff;
+      z-index: 100;
+      box-sizing: border-box;
+      padding-bottom: 8px; /* small gap below header */
+    }
+
+    .site-header-inner {
+      display: flex;
+      justify-content: space-between; /* logo left, menu right */
+      align-items: center;
+      width: 100%;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 16px 0;
+      box-sizing: border-box;
+    }
+
+    /* LOGO */
+    .logo-with-text {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+      text-decoration: none;
+      color: #999999;
+    }
+
+    .site-name {
+      font-size: 24px;
+      font-weight: normal;
+      color: #999999;
+    }
+
+    /* MENU */
+    .main-nav {
+      display: flex;
+      gap: 18px;
+      font-size: 16px;
+      text-transform: lowercase;
+    }
+
+    .main-nav a {
+      color: #999999;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    .main-nav a:hover {
+      color: rgba(153,153,153,0); /* fade on hover */
+    }
+
+    /* HAMBURGER (mobile) */
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 4px;
+      cursor: pointer;
+      z-index: 110;
+    }
+
+    .hamburger div {
+      width: 24px;
+      height: 2px;
+      background: #999;
+    }
+
+    /* PAGE CONTENT */
+    .page {
+      max-width: 800px;
+      margin: 80px auto 40px auto; /* space for fixed header */
+      text-align: left;
+      line-height: 1.7;
+      padding: 0 20px;
+      font-size: var(--content-font-size-desktop);
+    }
+
+    .overview {
+      margin-bottom: 40px;  /* creates a gap before the first chart */
+    }
+
+    .page img {
+  max-width: 100%;   /* prevents image from being wider than its container */
+  height: auto;      /* maintain aspect ratio */
+  display: block;
+  margin-bottom: 28px; /* spacing below image */
+    }
+
+    .holdings-list {
+      font-size: 1em;
+      line-height: 1.8;
+    }
+
+    .page a {
+      color: #000;
+      text-decoration: none;
+      transition: color 0.3s ease;
+      -webkit-tap-highlight-color: rgba(0,0,0,0.2); /* subtle gray highlight on tap */
+    }
+
+    .page a:hover {
+      color: rgba(153,153,153,0); /* fade on hover */
+    }
+
+    @media (hover: none) {
+      .page a:hover,
+      .page a:active,
+      .page a:focus {
+        color: #000;
+      }
+    }
+
+
+
+    /* Mobile adjustments */
+    @media (max-width: 600px) {
+      .site-header-inner {
+        flex-direction: row;
+        justify-content: center; /* center logo */
+        padding: 16px 14px 24px 14px;
+        position: relative;
+      }
+
+      .logo-with-text {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translateX(-50%) translateY(-50%);
+      }
+
+      .hamburger {
+        position: absolute;
+        right: 14px;
+        top: 50%;
+        transform: translateY(-50%);
+        display: flex;
+      }
+
+      .main-nav {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background: #fff;
+        gap: 24px;
+        font-size: 20px;
+        transition: transform 0.4s ease;
+        transform: translateY(-100%);
+      }
+
+      .main-nav.show {
+        transform: translateY(0);
+        display: flex;
+      }
+
+      .page {
+        margin: 80px 8px 40px 8px; /* padding for mobile content */
+        font-size: var(--content-font-size-mobile);
+        padding: 0 8px;
+      }
+    }
+
+    .calendar {
+      display: grid;
+      grid-template-columns: minmax(0, 1.06fr) minmax(0, .94fr);
+      align-items: center;
+      gap: clamp(36px, 5vw, 64px);
+    }
+    .calendar-preview {
+      display: grid;
+      place-items: center;
+      padding: 10% 12%;
+      background: #f1f0ec;
+      cursor: zoom-in;
+    }
+    .calendar-preview img {
+      margin: 0;
+      width: 100%;
+      box-shadow: 0 1px 2px #36322712, 2px 6px 14px #36322714;
+      transition: box-shadow .25s ease;
+    }
+    .calendar-preview:hover img { box-shadow: 0 1px 2px #3632271f, 3px 9px 20px #36322721; }
+    body:has(.calendar-viewer[open]) { overflow: hidden; }
+    .calendar-viewer {
+      border: 0;
+      padding: 0;
+      background: transparent;
+      overflow: visible;
+      max-width: none;
+      max-height: none;
+      cursor: zoom-out;
+    }
+    .calendar-viewer::backdrop { background: #f1f0ec; }
+    .calendar-viewer img {
+      display: block;
+      width: auto;
+      height: auto;
+      max-width: calc(100vw - 24px);
+      max-height: calc(100vh - 96px);
+      max-height: calc(100dvh - 96px);
+      box-shadow: 0 1px 2px #36322712, 2px 6px 24px #36322714;
+    }
+    .calendar-viewer button {
+      position: fixed;
+      top: 4px;
+      right: 4px;
+      width: 44px;
+      height: 44px;
+      padding: 0;
+      border: 0;
+      background: transparent;
+      color: #555;
+      font: 28px/1 Baskerville, serif;
+      cursor: pointer;
+    }
+    @media screen and (max-height: 520px) and (orientation: landscape) {
+      .calendar-viewer { max-height: 94dvh; overflow: auto; }
+      .calendar-viewer img { max-height: none; width: min(100vw - 100px, 640px); }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .calendar-viewer[open] img { animation: enlarge .22s ease-out; }
+      @keyframes enlarge { from { opacity: 0; transform: scale(.95); } }
+    }
+    @font-face {
+      font-family: "Baskervville";
+      src: url("assets/Baskervville-Italic.ttf") format("truetype");
+      font-style: italic;
+      font-weight: 400;
+      font-display: swap;
+    }
+    .calendar h2 {
+      margin: 0;
+      font: italic 400 1.5em/1.2 "Baskervville", Baskerville, serif;
+    }
+    .calendar p { margin: 1em 0; max-width: 18em; text-wrap: pretty; }
+    .calendar p:last-of-type { margin-bottom: 1.5em; }
+    .calendar-download { font-size: .94em; }
+    @media (min-width: 601px) and (max-width: 840px) {
+      .site-header-inner { padding-inline: 20px; }
+    }
+    @media (max-width: 600px) {
+      .calendar { grid-template-columns: 1fr; gap: 26px; }
+      .calendar-preview { padding: 26px 0; }
+      .calendar-preview img { width: min(69%, 260px); }
+      .calendar p { margin: .6em 0 .9em; max-width: 22em; }
+    }
+    @media print {
+      @page { size: A4 portrait; margin: 0; }
+      .site-header, .page h1, .calendar-info, .disclaimer, .calendar-viewer { display: none; }
+      .calendar-viewer::backdrop { background: transparent; }
+      .page, .calendar, .calendar-preview { display: block; max-width: none; margin: 0; padding: 0; background: white; }
+      .calendar-preview img { width: 100%; height: 100vh; object-fit: contain; box-shadow: none; }
+    }
+  </style>
+  <link rel="stylesheet" href="assets/titles.css?v=2">
+  <link rel="stylesheet" href="assets/notes.css">
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="site-header-inner">
+    <a href="/" class="logo-with-text">
+      <span class="logo-icon" aria-hidden="true"></span>
+      <span class="site-name">fieldsmock</span>
+    </a>
+
+    <!-- Hamburger for mobile -->
+    <div class="hamburger" id="hamburger">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="/letters">letters</a>
+      <a href="/curation" aria-current="page">curation</a>
+      <a href="/about">about</a>
+    </nav>
+  </div>
+</header>
+
+<main class="page">
+  <h1>scribbles</h1>
+
+  <section class="calendar page-opening-media" aria-labelledby="perpetual">
+    <a class="calendar-preview" href="assets/calendar.png?v=09e2f52b" aria-label="Enlarge the perpetual calendar" aria-haspopup="dialog" aria-controls="calendar-viewer">
+      <img src="assets/calendar.png?v=09e2f52b" alt="A page of 52 weekly spaces in four columns with the Fieldsmock mark at the bottom right." width="1696" height="2400">
+    </a>
+    <div class="calendar-info">
+      <h2 id="perpetual">perpetual calendar</h2>
+      <p>A year on a page.</p>
+      <p>Write down one thought at the end of each week. Keep track of key events and travels.</p>
+      <p>To look forward to and preserve.</p>
+      <a class="calendar-download" href="/assets/fieldsmock-perpetual-calendar.pdf?v=219a5d65" download="fieldsmock-perpetual-calendar.pdf">pdf</a>
+    </div>
+  </section>
+
+  <footer class="disclaimer">
+    <p>Disclaimer. This website is provided for general informational purposes only. Nothing on this website constitutes investment, financial, legal, or tax advice, or an offer to sell or a solicitation of an offer to buy any security or other financial instrument. Any views expressed are personal opinions and may change without notice. Past performance is not indicative of future results.</p>
+  </footer>
+</main>
+
+<dialog class="calendar-viewer" id="calendar-viewer" aria-label="Perpetual calendar">
+  <button type="button" aria-label="Close calendar preview">×</button>
+  <img src="assets/calendar.png?v=09e2f52b" alt="Perpetual calendar with 52 spaces for weekly notes, from January to December." width="1696" height="2400">
+</dialog>
+
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const preview = document.querySelector('.calendar-preview');
+    const viewer = document.getElementById('calendar-viewer');
+    if (viewer.showModal) {
+      preview.addEventListener('click', (event) => {
+        if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        viewer.showModal();
+      });
+      viewer.addEventListener('click', () => viewer.close());
+    }
+
+    const hamburger = document.getElementById('hamburger');
+    const mainNav = document.getElementById('mainNav');
+
+    if(hamburger && mainNav) {
+      hamburger.addEventListener('click', () => {
+        mainNav.classList.toggle('show');
+      });
+    }
+  });
+</script>
+
+</body>
+</html>

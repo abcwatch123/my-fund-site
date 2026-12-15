@@ -287,16 +287,12 @@
       .calendar-viewer[open] img { animation: enlarge .22s ease-out; }
       @keyframes enlarge { from { opacity: 0; transform: scale(.95); } }
     }
-    @font-face {
-      font-family: "Baskervville";
-      src: url("assets/Baskervville-Italic.ttf") format("truetype");
-      font-style: italic;
-      font-weight: 400;
-      font-display: swap;
-    }
     .calendar h2 {
       margin: 0;
-      font: italic 400 1.5em/1.2 "Baskervville", Baskerville, serif;
+      font-style: italic;
+      font-weight: 400;
+      font-size: 1.5em;
+      line-height: 1.2;
     }
     .calendar p { margin: 1em 0; max-width: 18em; text-wrap: pretty; }
     .calendar p:last-of-type { margin-bottom: 1.5em; }

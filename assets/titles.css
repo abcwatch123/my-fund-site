@@ -19,12 +19,38 @@
   margin: 0 0 var(--page-title-gap);
 }
 
-/* Letter headers own the gap below the title and language switch. */
+/* Letters and About share a baseline and spacing for the title and language switch. */
 .letter-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
   margin-bottom: var(--page-title-gap);
 }
 .letter-header h1 {
   margin-bottom: 0;
+}
+
+.lang-toggle {
+  flex-shrink: 0;
+  white-space: nowrap;
+  font-size: 12px;
+  letter-spacing: 0.4px;
+  color: #b3b3b3;
+  text-transform: uppercase;
+}
+.lang-toggle a {
+  color: #b3b3b3;
+  text-decoration: none;
+}
+.lang-toggle .active {
+  color: #000;
+  cursor: default;
+}
+
+.about-body h2 {
+  font: inherit;
+  margin: 1em 0;
 }
 
 /* Opening content must not introduce its own top margin. */

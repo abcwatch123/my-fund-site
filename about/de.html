@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-GE3S1QLJ5K"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-GE3S1QLJ5K');
+  </script>
+  <meta charset="UTF-8">
+  <title>fieldsmock</title>
+  <meta name="description" content="the future is subjective">
+  <link rel="canonical" href="https://fieldsmock.com/about/de">
+  <link rel="alternate" hreflang="en" href="https://fieldsmock.com/about">
+  <link rel="alternate" hreflang="de" href="https://fieldsmock.com/about/de">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="fieldsmock">
+  <meta property="og:title" content="fieldsmock">
+  <meta property="og:description" content="the future is subjective">
+  <meta property="og:url" content="https://fieldsmock.com/about/de">
+  <meta property="og:image" content="https://fieldsmock.com/assets/mud-1600.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="1200">
+  <meta property="og:image:alt" content="Ein Pferd mit Wagen an einem nebligen Strand">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="fieldsmock">
+  <meta name="twitter:description" content="the future is subjective">
+  <meta name="twitter:image" content="https://fieldsmock.com/assets/mud-1600.jpg">
+  <meta name="twitter:image:alt" content="Ein Pferd mit Wagen an einem nebligen Strand">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-a5a5bc78-16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-a5a5bc78-32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-a5a5bc78-48.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="../assets/content-protection.css?v=2">
+  <script src="../assets/content-protection.js?v=2" defer></script>
+
+  <style>
+    body {
+      font-family: Baskerville, serif;
+      margin: 0;
+      color: #000;
+    }
+
+    :root {
+      --content-font-size-desktop: 18px;
+      --content-font-size-mobile: 16px;
+    }
+
+    /* === HEADER === */
+    .site-header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: #fff;
+      z-index: 100;
+      box-sizing: border-box;
+      padding-bottom: 8px; /* small gap below header */
+    }
+
+    .site-header-inner {
+      display: flex;
+      justify-content: space-between; /* logo left, menu right */
+      align-items: center;
+      width: 100%;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 16px 0;
+      box-sizing: border-box;
+    }
+
+    /* LOGO */
+    .logo-with-text {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+      text-decoration: none;
+      color: #999999;
+    }
+
+    .site-name {
+      font-size: 24px;
+      font-weight: normal;
+      color: #999999;
+    }
+
+    /* MENU */
+    .main-nav {
+      display: flex;
+      gap: 18px;
+      font-size: 16px;
+      text-transform: lowercase;
+    }
+
+    .main-nav a {
+      color: #999999;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    .main-nav a:hover {
+      color: rgba(153,153,153,0); /* fade on hover */
+    }
+
+    /* HAMBURGER (mobile) */
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 4px;
+      cursor: pointer;
+      z-index: 110;
+    }
+
+    .hamburger div {
+      width: 24px;
+      height: 2px;
+      background: #999;
+    }
+
+    /* PAGE CONTENT */
+    .page {
+      max-width: 800px;
+      margin: 80px auto 40px auto; /* space for fixed header */
+      text-align: left;
+      line-height: 1.7;
+      padding: 0 20px;
+      font-size: var(--content-font-size-desktop);
+    }
+
+    .overview {
+      margin-bottom: 40px;  /* creates a gap before the first chart */
+    }
+
+    .page img {
+  max-width: 100%;   /* prevents image from being wider than its container */
+  height: auto;      /* maintain aspect ratio */
+  display: block;
+  margin-bottom: 28px; /* spacing below image */
+    }
+
+    .holdings-list {
+      font-size: 1em;
+      line-height: 1.8;
+    }
+
+    .page a {
+      color: #000;
+      text-decoration: none;
+      transition: color 0.3s ease;
+      -webkit-tap-highlight-color: rgba(0,0,0,0.2); /* subtle gray highlight on tap */
+    }
+
+    .page a:hover {
+      color: rgba(153,153,153,0); /* fade on hover */
+    }
+
+    @media (hover: none) {
+      .page a:hover,
+      .page a:active,
+      .page a:focus {
+        color: #000;
+      }
+    }
+
+
+
+    /* Mobile adjustments */
+    @media (max-width: 600px) {
+      .site-header-inner {
+        flex-direction: row;
+        justify-content: center; /* center logo */
+        padding: 16px 14px 24px 14px;
+        position: relative;
+      }
+
+      .logo-with-text {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translateX(-50%) translateY(-50%);
+      }
+
+      .hamburger {
+        position: absolute;
+        right: 14px;
+        top: 50%;
+        transform: translateY(-50%);
+        display: flex;
+      }
+
+      .main-nav {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background: #fff;
+        gap: 24px;
+        font-size: 20px;
+        transition: transform 0.4s ease;
+        transform: translateY(-100%);
+      }
+
+      .main-nav.show {
+        transform: translateY(0);
+        display: flex;
+      }
+
+      .page {
+        margin: 80px 8px 40px 8px; /* padding for mobile content */
+        font-size: var(--content-font-size-mobile);
+        padding: 0 8px;
+      }
+    }
+  </style>
+  <link rel="stylesheet" href="../assets/titles.css?v=3">
+  <link rel="stylesheet" href="../assets/notes.css">
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="site-header-inner">
+    <a href="/" class="logo-with-text">
+      <span class="logo-icon" aria-hidden="true"></span>
+      <span class="site-name">fieldsmock</span>
+    </a>
+
+    <!-- Hamburger for mobile -->
+    <div class="hamburger" id="hamburger">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="/letters">letters</a>
+      <a href="/curation">curation</a>
+      <a href="/about">about</a>
+    </nav>
+  </div>
+</header>
+
+<div class="page">
+  <div class="letter-header">
+    <h1 lang="en">the future is subjective</h1>
+    <div class="lang-toggle" aria-label="Language toggle">
+      <a href="/about" hreflang="en" data-local-href="../about.html">EN</a>
+      <span class="active">DE</span>
+    </div>
+  </div>
+
+  <p class="about-text">
+    Ein Field Smock ist genau das Richtige, wenn du im Schlamm steckst. Und so fühlt sich Investieren oft an.
+  </p>
+
+  <div class="about-image" data-protected-media>
+    <img
+      src="../assets/mud-800.jpg"
+      srcset="../assets/mud-800.jpg 800w, ../assets/mud-1600.jpg 1600w"
+      sizes="(max-width: 840px) calc(100vw - 32px), 800px"
+      width="800"
+      height="600"
+      alt="Im Schlamm"
+      draggable="false"
+      decoding="async"
+      fetchpriority="high">
+  </div>
+
+  <div class="about-body">
+    <p>Ich heisse Marc. Ich werde oft gefragt, wie ich das eigentlich mache, was ich mache, oder warum ich das eigentlich mache, was ich mache. Da kann ich genauso gut versuchen, meine Gedanken hier an einer Stelle zu verdichten. Als Erstes muss ich anerkennen, dass es viele gibt, die das besser können als ich. Ich danke Gott, dass ich überhaupt diese Möglichkeit habe. Ich mache das erst seit Kurzem, und das hier ist einfach meine bisherige Erfahrung.</p>
+
+    <h2>Mehr für weniger</h2>
+
+    <p>Ich habe neben meinem Vollzeitjob angefangen zu investieren. Das änderte sich, als ich mit dem Investieren mehr Geld verdiente als mit meinem Job. Ich glaube nicht an Side Hustles. Ich glaube, wenn du etwas gut kannst und wirklich daran glaubst, solltest du es zu deinem Main Hustle machen. Nenn es Faulheit oder Effizienz, aber ich bin besessen davon, mit möglichst wenig Aufwand den Ertrag zu maximieren.</p>
+
+    <h2>Preis wert</h2>
+
+    <p>Die eigentliche Kunst beim Investieren besteht darin, Preis und Wert auseinanderzuhalten. Vielleicht sagen dir alle um dich herum, etwas sei diesen oder jenen Preis wert. Es ist deine Aufgabe, von ersten Prinzipien auszugehen, kritisch zu denken und so zu erkennen, was es wirklich wert ist.</p>
+
+    <p>Du musst ein Contrarian sein und recht haben. Ein Contrarian zu sein ist leicht, wenn du allem widersprichst. Und recht zu haben ist leicht, wenn du bloß das Offensichtliche aussprichst. Aber ein Contrarian zu sein und recht zu haben, das ist sehr schwierig.</p>
+
+    <p>Als ich aufwuchs, erinnerte mich mein Vater oft daran, dass die Leute heutzutage von allem den Preis und von nichts den Wert kennen. Ihm ging es um Materialismus und darum, worauf es im Leben wirklich ankommt. Aber der Satz fasst auch knapp und treffend zusammen, was Investieren ist. Meine Aufgabe ist es, den Unterschied zwischen Preis und Wert zu erkennen und daraus Kapital zu schlagen.</p>
+
+    <h2>Der Underdog</h2>
+
+    <p>Es ist auch die Geschichte davon, an ein Unternehmen zu glauben, wenn sonst niemand daran glaubt. Die Zukunft ist subjektiv. Dem Underdog die Daumen drücken. Die richtigen Leute, die übersehen werden, auch dann unterstützen, wenn andere das anders sehen. Das spricht mich zutiefst an. Als Kind kam ich im Schulsystem nicht besonders gut zurecht. Ich kam gerade so durch, und die meisten meiner Lehrer konnten mich nicht leiden. Aber die Lehrer und die anderen Menschen, die eben doch an mich geglaubt haben, die werde ich nie vergessen.</p>
+
+    <p>Wirklich belohnt wird, wer sich ins Unbekannte wagt. Nicht, wer es sich im Bekannten bequem macht. Es ist ein Ruf zum Abenteuer, und du musst aufs Spiel setzen, was du hast, um zu erleben, was kommt.</p>
+
+    <h2>Schmerz und Mut</h2>
+
+    <p>Für harte Arbeit wirst du bezahlt. Aber harte Arbeit mit Mut zahlt sich aus. Der Mut, eine Gelegenheit zu ergreifen. Der Mut zu handeln, wenn dir die Leute vielleicht sagen, es sei falsch, du aber weißt, dass es richtig ist. Investiere in die Übersehenen. Setze deine Zeit, deine Fähigkeiten und deine Ressourcen ein. Finde etwas Schwieriges und Wichtiges, das sonst niemand tun will. Sei mutig und tu es. Es wird wehtun, aber es wird sich lohnen.</p>
+
+    <p>„Wenn da eine Lücke ist und du nicht mehr hineinstichst, bist du kein Rennfahrer mehr“, hat Ayrton Senna gesagt. Daran denke ich oft. Und das gilt ganz bestimmt auch für das Leben außerhalb des Rennsports. Hab den Mut, in die Lücke zu stechen.</p>
+  </div>
+
+  <footer class="disclaimer">
+    <p>Haftungsausschluss</p>
+    <p>Diese Website dient ausschliesslich allgemeinen Informationszwecken. Keine der auf dieser Website enthaltenen Informationen stellt eine Anlage-, Finanz-, Rechts- oder Steuerberatung dar. Ebenso stellen die Inhalte weder ein Angebot zum Verkauf noch eine Aufforderung zur Abgabe eines Angebots zum Kauf von Wertpapieren oder sonstigen Finanzinstrumenten dar.</p>
+    <p>Sämtliche geäusserten Ansichten und Einschätzungen geben persönliche Meinungen wieder und können jederzeit ohne vorherige Ankündigung geändert werden. Die Wertentwicklung in der Vergangenheit ist kein verlässlicher Indikator für zukünftige Ergebnisse.</p>
+  </footer>
+</div>
+
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    if (location.protocol === 'file:') {
+      const link = document.querySelector('.lang-toggle a');
+      link.href = link.dataset.localHref;
+    }
+
+    const hamburger = document.getElementById('hamburger');
+    const mainNav = document.getElementById('mainNav');
+
+    if(hamburger && mainNav) {
+      hamburger.addEventListener('click', () => {
+        mainNav.classList.toggle('show');
+      });
+    }
+  });
+</script>
+
+</body>
+</html>

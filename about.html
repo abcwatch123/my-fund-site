@@ -14,6 +14,8 @@
   <title>fieldsmock</title>
   <meta name="description" content="the future is subjective">
   <link rel="canonical" href="https://fieldsmock.com/about">
+  <link rel="alternate" hreflang="en" href="https://fieldsmock.com/about">
+  <link rel="alternate" hreflang="de" href="https://fieldsmock.com/about/de">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="fieldsmock">
   <meta property="og:title" content="fieldsmock">
@@ -219,7 +221,7 @@
       }
     }
   </style>
-  <link rel="stylesheet" href="assets/titles.css?v=2">
+  <link rel="stylesheet" href="assets/titles.css?v=3">
   <link rel="stylesheet" href="assets/notes.css">
 </head>
 
@@ -248,7 +250,13 @@
 </header>
 
 <div class="page">
-  <h1>the future is subjective</h1>
+  <div class="letter-header">
+    <h1>the future is subjective</h1>
+    <div class="lang-toggle" aria-label="Language toggle">
+      <span class="active">EN</span>
+      <a href="/about/de" hreflang="de" data-local-href="about/de.html">DE</a>
+    </div>
+  </div>
 
   <p class="about-text">
     A field smock is perfect when you're in the mud, which is often how investing feels.
@@ -270,27 +278,27 @@
   <div class="about-body">
     <p>My name is Marc. I am frequently asked how it is I do what I do, or why it is I do what I do. So I might as well try to distill my thoughts in one place. The first thing to acknowledge is that there are many people better at this than me. I thank God that I even have this opportunity. I have been doing this for a short time and this is just my experience so far.</p>
 
-    <p>More for less</p>
+    <h2>More for less</h2>
 
     <p>I started investing on the side while I had a full time job. Things changed when I started making more money investing than at my job. I do not believe in side hustles. I believe that if you are good at something and truly believe in it, you should make it your main hustle. Call it laziness or efficiency, but I am obsessed with maximising reward for the least amount of effort.</p>
 
-    <p>Price value</p>
+    <h2>Price value</h2>
 
     <p>The real skill in investing is in price value. Everyone around you might be saying something is worth a certain price. It is your job to think critically based on first principles to discern what its true value is.</p>
 
     <p>You have to be both contrarian and right. It is easy to be contrarian by disagreeing with everything. And it is easy to be right by simply stating the obvious. But it is very difficult to be both contrarian and right.</p>
 
-    <p>Growing up, my father often reminded me that nowadays people know the price of everything and the value of nothing. He was making a point about materialism and what really matters in life, but it is applicable to investing too. My role is to find and capitalise on the difference between price and value.</p>
+    <p>Growing up, my father often reminded me that nowadays people know the price of everything and the value of nothing. He was making a point about materialism and what really matters in life, but it is also a pithy summary of what investing is. My role is to find and capitalise on the difference between price and value.</p>
 
-    <p>The underdog</p>
+    <h2>The underdog</h2>
 
     <p>It is also the story of believing in a company when nobody else does. The future is subjective. Rooting for the underdog. Supporting the right people who are overlooked, when others disagree. This speaks deeply to me. I did not do well as a kid in the school system. I scraped by and most of my teachers disliked me. But the teachers and people that did believe in me, I remember forever.</p>
 
     <p>Venturing into the unknown is what it takes to obtain true reward. Not being comfortable in what is known. It is a call to adventure and you have to risk what you have in order to experience what is to come.</p>
 
-    <p>Pain and courage</p>
+    <h2>Pain and courage</h2>
 
-    <p>Hard work pays. But hard work with courage pays off. Courage to act on an opportunity. Courage to act when people might be telling you it is wrong, but you know it is right. Find something hard and important that no one else wants to do. Be courageous and do it. It will be painful, but worth it.</p>
+    <p>Hard work pays. But hard work with courage pays off. Courage to act on an opportunity. Courage to act when people might be telling you it is wrong, but you know it is right. Invest in the overlooked. Use your time, abilities, and resources. Find something hard and important that no one else wants to do. Be courageous and do it. It will be painful, but worth it.</p>
 
     <p>Ayrton Senna said, 'If you no longer go for a gap that exists, you're no longer a racing driver.' I think about this a lot. And it certainly applies to life beyond racing. Have the courage to go for the gap.</p>
   </div>
@@ -302,6 +310,11 @@
 
 <script>
   document.addEventListener("DOMContentLoaded", () => {
+    if (location.protocol === 'file:') {
+      const link = document.querySelector('.lang-toggle a');
+      link.href = link.dataset.localHref;
+    }
+
     const hamburger = document.getElementById('hamburger');
     const mainNav = document.getElementById('mainNav');
 
